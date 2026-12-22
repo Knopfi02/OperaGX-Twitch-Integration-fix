@@ -1,0 +1,58 @@
+{
+   "contextMenuLogout": {
+      "description": "'Log out' context menu item label",
+      "message": "Выйсці"
+   },
+   "extDescription": {
+      "description": "Exstension description",
+      "message": "Панэль Twitch"
+   },
+   "extName": {
+      "description": "Extension name",
+      "message": "Twitch"
+   },
+   "feedback": {
+      "description": "Feedback badge",
+      "message": "Водгук"
+   },
+   "feedbackDescription": {
+      "description": "Feedback description",
+      "message": "Ацаніце гэту функцыю."
+   },
+   "followed": {
+      "description": "List of followed channels",
+      "message": "Падпіскі на каналы"
+   },
+   "followers": {
+      "description": "Number of followers",
+      "message": "Падпісчыкі"
+   },
+   "goToTwitch": {
+      "description": "Go to Twitch button",
+      "message": "Перайсці ў Twitch"
+   },
+   "login": {
+      "description": "Login button",
+      "message": "Увайсці"
+   },
+   "mute": {
+      "description": "'Mute' context menu item label",
+      "message": "Выключыць гук"
+   },
+   "titleBar": {
+      "description": "Title bar",
+      "message": "Глядзіце, дзе ідуць трансляцыі"
+   },
+   "titleBarDescription": {
+      "description": "Title bar description before login",
+      "message": "Увайдзіце ў Twitch, каб убачыць каналы, на якія вы падпісаны, даведацца, якія з іх вядуць трансляцыі ў рэжыме рэальнага часу, і атрымліваць апавяшчэнні пра пачатак новых трансляцый."
+   },
+   "titleBarLogged": {
+      "description": "Title bar when logged",
+      "message": "Ваш уліковы запіс"
+   },
+   "unmute": {
+      "description": "'Unmute' context menu item label",
+      "message": "Уключыць гук"
+   }
+}
